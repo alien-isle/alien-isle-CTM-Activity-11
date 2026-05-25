@@ -1,8 +1,8 @@
-Activity # 12: SOC Log Monitoring & Threat Detection Simulation
+Activity # 11: SOC Log Monitoring & Threat Detection Simulation
 CTF-Style Cybersecurity Activity
 
 GitHub Repository: 
-	https://github.com/xen0byt3/xen0byt3-CTM-Activity-12
+	https://github.com/alien-isle/alien-isle-CTM-Activity-11
 
 Overview
 	This activity is a Cyber Threat Monitoring Simulation where you will act as a SOC Analyst.
@@ -29,7 +29,7 @@ Installation / Setup
 
 	Go to the repository
 	Download the files or clone the repo:
-	git clone https://github.com/xen0byt3/xen0byt3-CTM-Activity-12.git
+	git clone https://github.com/alien-isle/alien-isle-CTM-Activity-11
 	Locate the .exe file
 	Run the simulator
 
@@ -99,7 +99,7 @@ Choose one of the following:
 	Option 1 (Recommended)
 		Upload your 
 		log_monitoring_report.txt and flag_monitoring_report.txt to your GitHub repository
-		Add xen0byt3 as a collaborator
+		Add alien-isle as a collaborator
 
 	Option 2 (Most Recommended)
 		Create a Pull Request containing your 
